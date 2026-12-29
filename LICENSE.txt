@@ -1,0 +1,105 @@
+EV3 games by taiyaki046: PaddleBrick, Stack, Ball Game
+Copyright (c) 2024-2026 taiyaki046
+
+日本語は下にあります。どちらかで意味が違う時は、日本語の文に従います。
+
+
+1. What you may do
+
+You may, free of charge and for non-commercial purposes only:
+  - play the games and copy them,
+  - share them with others, as they are,
+  - change them, and share your changed version.
+
+"Non-commercial" means that no money or other gain comes from them. Do not sell
+them, put them in something that is sold, or use them for advertising or to ask
+for donations. Schools, clubs and personal videos without income are fine.
+
+2. What we ask
+
+When you share a game, changed or not:
+  - keep this file with it,
+  - name the author, taiyaki046,
+  - if you changed it, say so, and say what you changed.
+
+3. Files with their own license
+
+These sounds and pictures are not covered by the terms above. You may use them
+under their own licenses alone (COPYING-GPL-2.0.txt).
+
+  a) From LEGO's published EV3 firmware source, lms2012.
+     Copyright (C) 2010-2013 The LEGO Group. GNU General Public License,
+     version 2. Published at
+     https://github.com/mindboards/ev3sources (commit
+     78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072). Under lms2012/ there:
+       Click.rsf, Click 2.rsf   lms2012/doc/graphics/BITMAPS/SOUNDS/Click.rsf
+       Confirm.rsf              lms2012/doc/graphics/BITMAPS/SOUNDS/GeneralConfirm.rsf
+       General alert.rsf        lms2012/doc/graphics/BITMAPS/SOUNDS/GeneralAlarm.rsf
+       Hello.rsf                lms2012/doc/graphics/BITMAPS/SOUNDS/1.rsf
+       Overpower.rsf            lms2012/doc/graphics/BITMAPS/SOUNDS/OverpowerAlert.rsf
+       Accept.rgf, Warning.rgf  lmssrc/Brick Program/OnBrickImage05.bmp and
+                                OnBrickImage08.bmp, as that source turns them
+                                into .rgf
+
+  b) Made by taiyaki046 with sources/make-sample-assets.py. GNU General Public
+     License, version 2 or later.
+       PaddleBrick: Paddle SE 1.rsf, tennis.rsf, Start up.rsf, Play.rgf,
+                    Decline 1.rgf, Neutral.rgf
+       Stack:       brick drop.rsf, do.rsf, re.rsf, mi.rsf, fa.rsf, so.rsf,
+                    ra.rsf, si.rsf, do2.rsf, gameover.rsf
+       Ball Game:   Okay.rsf, point.rsf, game over.rsf, Neutral.rgf
+
+4. No warranty
+
+The games come as they are, without any warranty. The author is not liable for
+any damage from their use, as far as the law allows.
+
+5. Trademarks
+
+LEGO(R) and MINDSTORMS(R) are trademarks of the LEGO Group, which does not
+sponsor, authorize or endorse these games. The programs were made and compiled
+with the LEGO(R) MINDSTORMS(R) EV3 software, whose license lets people share
+what they make with it for non-commercial purposes.
+
+
+----------------------------------------------------------------------
+日本語
+
+
+1. してよい事
+
+お金をもうけない目的（非商用）に限り、無料で次の事ができます。
+  - 遊ぶ、コピーする
+  - そのまま、ほかの人に配る
+  - 改造する、改造した物を配る
+
+「非商用」は、お金やほかの利益を得ない事です。売る、売り物に入れる、広告や寄付の
+お願いに使う、はできません。学校やクラブで使う事と、収入の無い個人の動画はかまいません。
+
+2. お願い
+
+配る時は（改造してもしなくても）、
+  - このファイルを一緒に入れてください
+  - 作者の名前 taiyaki046 を書いてください
+  - 改造した時は、改造した事と、変えた所を書いてください
+
+3. 別のライセンスの物
+
+次の音と絵には、上の決まりは当てはまりません。それぞれのライセンスだけで使えます
+（COPYING-GPL-2.0.txt）。
+
+  a) LEGOが公開したEV3のファームウェアのソース「lms2012」の物（上の3のa）。
+     Copyright (C) 2010-2013 The LEGO Group。GNU GPL バージョン2。
+  b) taiyaki046が sources/make-sample-assets.py で作った物（上の3のb）。
+     GNU GPL バージョン2かそれ以降。
+
+4. 保証
+
+このゲームには保証がありません。使って起きた損害について、作者は法律が許す範囲で
+責任を負いません。
+
+5. 商標
+
+LEGO(R) と MINDSTORMS(R) は LEGO Group の商標です。LEGO Group は、このゲームの
+後援・許可・推薦をしていません。プログラムは LEGO(R) MINDSTORMS(R) EV3 ソフトウェアで
+作り、コンパイルしました。そのライセンスは、作った物を非商用で配る事を認めています。

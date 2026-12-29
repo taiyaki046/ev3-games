@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.ev3 binary
+*.rbf binary
+*.rsf binary
+*.rgf binary
+*.png binary
