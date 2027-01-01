@@ -15,8 +15,8 @@ These games are unofficial. The LEGO Group does not sponsor, authorize or endors
 
 You do not need the EV3 software for this.
 
-1. Download these files, and unpack them if they came as a ZIP.
-2. Copy what is **inside** the `sd-card` folder (the folders `PaddleBrick0_10`, `Stack1_6` and `BallGame3_0`) to the top of a microSD card. Use a FAT32 card of up to 32 GB.
+1. Download `ev3-games-1.0-sd-card.zip` from [Releases](https://github.com/taiyaki046/ev3-games/releases/latest), and unpack it.
+2. Copy the three folders in it (`PaddleBrick0_10`, `Stack1_6` and `BallGame3_0`) to the top of a microSD card. Use a FAT32 card of up to 32 GB.
 3. Turn the brick off, put the card in, and turn it on.
 4. On the brick's second tab (files), open `SD_Card` and the folder of a game, choose the item with the ▷ (`PaddleBrick`, `stack` or `main`), and press the centre button.
 
@@ -24,7 +24,7 @@ Press the Back button to leave a game. Settings and scores are kept in the game'
 
 ## Play or change them with the EV3 software
 
-Open a `.ev3` file from the `projects` folder in the LEGO® MINDSTORMS® EV3 software for computers. Connect the brick, open the program below, and choose "Download and Run".
+Download the `.ev3` file of a game from [Releases](https://github.com/taiyaki046/ev3-games/releases/latest), and open it in the LEGO® MINDSTORMS® EV3 software for computers. Keep the file's name: it becomes the name of the game's folder. Connect the brick, open the program below, and choose "Download and Run".
 
 | Project | Program to start |
 |---|---|
@@ -74,7 +74,7 @@ The game shows one line in Japanese on the User ID screen: "Set a user ID to kee
 
 They were tested with the official firmware 1.10E running on a computer. Not all of this version has been tested on a real brick.
 
-## What is in here
+## What is in this repository
 
 | Folder | What it holds |
 |---|---|
